@@ -1,0 +1,36 @@
+{
+  "model_name": "retention_stacking_pipeline",
+  "saved_at": "20251023_164801",
+  "model_file": "c:\\UTL\\ML_projects\\Employee_attrition_retention\\retention\\retention_complete_package\\models\\retention_model_20251023_164801.pkl",
+  "latest_model_file": "c:\\UTL\\ML_projects\\Employee_attrition_retention\\retention\\retention_complete_package\\models\\retention_model_latest.pkl",
+  "preprocessor_file": "c:\\UTL\\ML_projects\\Employee_attrition_retention\\retention\\retention_complete_package\\models\\preprocessor_20251023_164801.pkl",
+  "results_csv": "c:\\UTL\\ML_projects\\Employee_attrition_retention\\retention\\retention_complete_package\\models\\model_results_summary.csv",
+  "classification_reports": "c:\\UTL\\ML_projects\\Employee_attrition_retention\\retention\\retention_complete_package\\models\\model_classification_reports.json",
+  "target_column": "left",
+  "numeric_features": [
+    "empid",
+    "satisfaction_level",
+    "last_evaluation",
+    "number_project",
+    "average_montly_hours",
+    "time_spend_company",
+    "Work_accident",
+    "promotion_last_5years"
+  ],
+  "categorical_features": [
+    "salary"
+  ],
+  "feature_names": [
+    "num__empid",
+    "num__satisfaction_level",
+    "num__last_evaluation",
+    "num__number_project",
+    "num__average_montly_hours",
+    "num__time_spend_company",
+    "num__Work_accident",
+    "num__promotion_last_5years",
+    "cat__salary_high",
+    "cat__salary_low",
+    "cat__salary_medium"
+  ]
+}
